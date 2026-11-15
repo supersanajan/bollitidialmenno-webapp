@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-11-14"
+  "updated": "2026-11-15"
  },
  "players": [
   {
@@ -1831,7 +1831,83 @@ window.BOLLITI = {
      "pf": 1
     }
    ],
-   "app": null,
+   "app": {
+    "flow": null,
+    "players": [
+     {
+      "p": "ragno-violino",
+      "min": "24:06",
+      "fta": 1,
+      "pm": 11
+     },
+     {
+      "p": "pizza",
+      "min": "19:34",
+      "fta": 3,
+      "pm": 7
+     },
+     {
+      "p": "il-grigio",
+      "min": "19:51",
+      "fta": 4,
+      "pm": -3
+     },
+     {
+      "p": "guala",
+      "min": "21:52",
+      "fta": 0,
+      "pm": 20
+     },
+     {
+      "p": "bobby",
+      "min": "12:11",
+      "fta": 0,
+      "pm": -5
+     },
+     {
+      "p": "wade",
+      "min": "00:00",
+      "fta": 0,
+      "pm": 0
+     },
+     {
+      "p": "santo",
+      "min": "23:40",
+      "fta": 0,
+      "pm": -8
+     },
+     {
+      "p": "betti",
+      "min": "15:55",
+      "fta": 0,
+      "pm": -2
+     },
+     {
+      "p": "enri",
+      "min": "04:59",
+      "fta": 0,
+      "pm": -9
+     },
+     {
+      "p": "tia",
+      "min": "29:41",
+      "fta": 0,
+      "pm": -3
+     },
+     {
+      "p": "josia",
+      "min": "19:14",
+      "fta": 0,
+      "pm": 3
+     },
+     {
+      "p": "giannino",
+      "min": "08:57",
+      "fta": 0,
+      "pm": 4
+     }
+    ]
+   },
    "recap": {
     "source": "racconto di Jan (caption Instagram non ancora disponibile)",
     "headline": "Guala, tripla a 6 secondi dalla fine: vittoria sofferta a Merate",
