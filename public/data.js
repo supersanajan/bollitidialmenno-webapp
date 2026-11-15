@@ -1909,8 +1909,8 @@ window.BOLLITI = {
     ]
    },
    "recap": {
-    "source": "racconto di Jan (caption Instagram non ancora disponibile)",
-    "headline": "Guala, tripla a 6 secondi dalla fine: vittoria sofferta a Merate",
+    "source": "caption Instagram",
+    "headline": "Vittoria in extremis a Merate: la tripla di Guala a 6 secondi dalla fine",
     "running_score": [
      "10-13",
      "28-20",
@@ -1920,24 +1920,24 @@ window.BOLLITI = {
     "moments": [
      {
       "q": "Q1",
-      "text": "Partenza contratta: Rhinos avanti 13-10 dopo dieci minuti, con 6 punti di Tia a tenere a galla i Bolliti."
+      "text": "Primo quarto molto contratto: con Tia e la solita bomba del Ragno i Bolliti restano a contatto, ma Robbiate chiude avanti 13-10."
      },
      {
       "q": "Q2",
-      "text": "Il quarto migliore: 18-7 con le triple di Pizza, Santo e Ragno Violino, e all'intervallo è 28-20."
+      "text": "I padroni di casa non segnano più e i Bolliti ne approfittano per allungare: 28-20 all'intervallo."
      },
      {
       "q": "Q3",
-      "text": "Si segna poco da entrambe le parti: la tripla di Betti chiude il quarto sul 39-29."
+      "text": "Le due squadre si equivalgono e il margine resta invariato: 39-29 a dieci minuti dalla fine."
      },
      {
       "q": "Q4",
-      "text": "I Rhinos ne fanno 20 nell'ultimo quarto e riprendono il 49 pari. A 23 secondi dalla fine timeout Bolliti: palla che gira dentro e fuori, scarico per Guala e tripla del sorpasso a 6 secondi dalla sirena. Dopo il loro timeout i Rhinos non segnano: 52-49. Il regalo di compleanno, Guala se l'è fatto da solo."
+      "text": "Robbiate alza pressione e ritmo: 18 punti in pochissimi minuti e +5 a poco dalla fine, dopo essere stata sotto per più di 35 minuti. Un canestro da sotto e una bomba del Ragno dalla linea della pallavolo valgono il 49 pari a meno di un minuto dalla fine. Poi il finale da film: a 6 secondi dalla sirena Guala si prende la tripla e la mette, alla vigilia del suo compleanno. Robbiate ci prova fino all'ultimo, ma il PDF è rosa: 4-3 in campionato."
      }
     ],
     "opponent_3pt_made": null,
     "team_photo": "/img/foto/partita-7.jpg",
-    "instagram_post": null,
+    "instagram_post": "https://www.instagram.com/p/DfwonNyESdP/",
     "gallery_note": "Il festeggiato della serata: Guala.",
     "gallery": [
      "/img/foto/partita-7-2.jpg"
