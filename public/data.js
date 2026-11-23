@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-11-16"
+  "updated": "2026-11-23"
  },
  "players": [
   {
@@ -1943,6 +1943,187 @@ window.BOLLITI = {
      "/img/foto/partita-7-2.jpg"
     ]
    }
+  },
+  {
+   "round": 8,
+   "date": "2026-11-20",
+   "home": false,
+   "opponent": "ARS Rovagnate",
+   "score": {
+    "bolliti": 56,
+    "opponent": 84
+   },
+   "result": "L",
+   "overtime": false,
+   "quarters": {
+    "bolliti": [
+     15,
+     13,
+     14,
+     14
+    ],
+    "opponent": [
+     22,
+     26,
+     19,
+     17
+    ]
+   },
+   "bench_as_staff": [],
+   "stats": [
+    {
+     "p": "ragno-violino",
+     "n": 7,
+     "s": true,
+     "pts": 6,
+     "p2": 0,
+     "p3": 2,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "il-grigio",
+     "n": 9,
+     "s": true,
+     "pts": 7,
+     "p2": 2,
+     "p3": 1,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "guala",
+     "n": 10,
+     "s": false,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "bobby",
+     "n": 11,
+     "s": false,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "santo",
+     "n": 17,
+     "s": false,
+     "pts": 7,
+     "p2": 2,
+     "p3": 1,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "luchi",
+     "n": 18,
+     "s": false,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "betti",
+     "n": 19,
+     "s": true,
+     "pts": 7,
+     "p2": 1,
+     "p3": 1,
+     "ft": 2,
+     "pf": 1
+    },
+    {
+     "p": "enri",
+     "n": 20,
+     "s": false,
+     "pts": 4,
+     "p2": 0,
+     "p3": 0,
+     "ft": 4,
+     "pf": 1
+    },
+    {
+     "p": "cape",
+     "n": 22,
+     "s": false,
+     "pts": 7,
+     "p2": 3,
+     "p3": 0,
+     "ft": 1,
+     "pf": 3
+    },
+    {
+     "p": "galbio",
+     "n": 24,
+     "s": true,
+     "pts": 2,
+     "p2": 1,
+     "p3": 0,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "tia",
+     "n": 25,
+     "s": true,
+     "pts": 9,
+     "p2": 0,
+     "p3": 3,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "josia",
+     "n": 27,
+     "s": false,
+     "pts": 4,
+     "p2": 1,
+     "p3": 0,
+     "ft": 2,
+     "pf": 2
+    }
+   ],
+   "app": null,
+   "recap": {
+    "source": "caption Instagram",
+    "headline": "Serata storta a La Valletta Brianza: Rovagnate le mette tutte, finisce 84-56",
+    "running_score": [
+     "15-22",
+     "28-48",
+     "42-67",
+     "56-84"
+    ],
+    "moments": [
+     {
+      "q": "Q1",
+      "text": "Rovagnate parte forte e chiude il primo quarto avanti 22-15."
+     },
+     {
+      "q": "Q2",
+      "text": "Secondo quarto da 26-13 per i padroni di casa: 48-28 all'intervallo."
+     },
+     {
+      "q": "Q3",
+      "text": "I Bolliti segnano i loro soliti punti, ma dall'altra parte la dea bendata ci vede benissimo e premia tutti: 67-42 a dieci minuti dalla fine."
+     },
+     {
+      "q": "Q4",
+      "text": "Si poteva fare qualcosina di più, ma la serata giusta è girata a loro: 84-56. Il saggio Coach Diego archivia così: meglio perderne una di 30 che 30 di 1."
+     }
+    ],
+    "opponent_3pt_made": null,
+    "team_photo": "/img/foto/partita-8.jpg",
+    "instagram_post": "https://www.instagram.com/p/DgADAddkQIg/"
+   }
   }
  ],
  "discipline": {
@@ -2139,7 +2320,7 @@ window.BOLLITI = {
   }
  ],
  "standings": {
-  "updated": "2026-11-16",
+  "updated": "2026-11-17",
   "after_round": 7,
   "source": "FIP – Dettaglio giornata, DR3 girone C",
   "rows": [
@@ -2348,6 +2529,7 @@ window.BOLLITI = {
   "partita-6",
   "partita-7",
   "partita-7-2",
+  "partita-8",
   "sponsor-edil-damano",
   "sponsor-la-fioreria"
  ]
