@@ -2429,7 +2429,40 @@ window.BOLLITI = {
     ]
    },
    "recap": {
-    "team_photo": "/img/foto/partita-9.jpg"
+    "source": "caption Instagram",
+    "headline": "Beffa allo scadere: avanti per quasi tutta la partita, Mandello la vince con una tripla a 1 secondo dalla fine",
+    "running_score": [
+     "21-20",
+     "36-37",
+     "50-46",
+     "67-67",
+     "74-75"
+    ],
+    "moments": [
+     {
+      "q": "Q1",
+      "text": "Partita subito aperta: tanti canestri, pochi falli e gioco propositivo da entrambe le parti. 21-20 dopo dieci minuti."
+     },
+     {
+      "q": "Q2",
+      "text": "Si resta punto a punto: all'intervallo Mandello è avanti di uno, 36-37."
+     },
+     {
+      "q": "Q3",
+      "text": "I Bolliti rimettono la testa avanti e chiudono il terzo quarto sul 50-46."
+     },
+     {
+      "q": "Q4",
+      "text": "Ragno Violino, dopo una serata a salve, infila due canestri pesantissimi: +12 a cinque minuti dalla fine. Poi qualche pallone perso a metà campo e un paio di canestri facili girano l'inerzia, e Mandello impatta sul 67 pari alla sirena."
+     },
+     {
+      "q": "S",
+      "text": "Nel supplementare i Bolliti segnano subito e arrivano sul 74-72 a pochi secondi dalla fine. Azione lunga di Mandello e tripla a 1 secondo dalla sirena: 74-75. Il foglio è giallo, ma i due punti se li meritavano gli Aiolfi's Boys."
+     }
+    ],
+    "opponent_3pt_made": null,
+    "team_photo": "/img/foto/partita-9.jpg",
+    "instagram_post": "https://www.instagram.com/p/DgYErVskYvi/"
    }
   }
  ],
