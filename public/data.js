@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-11-23"
+  "updated": "2026-12-01"
  },
  "players": [
   {
@@ -2092,7 +2092,83 @@ window.BOLLITI = {
      "pf": 2
     }
    ],
-   "app": null,
+   "app": {
+    "flow": null,
+    "players": [
+     {
+      "p": "ragno-violino",
+      "min": "15:36",
+      "fta": 0,
+      "pm": -12
+     },
+     {
+      "p": "il-grigio",
+      "min": "16:03",
+      "fta": 0,
+      "pm": -10
+     },
+     {
+      "p": "guala",
+      "min": "07:42",
+      "fta": 0,
+      "pm": -8
+     },
+     {
+      "p": "bobby",
+      "min": "18:25",
+      "fta": 0,
+      "pm": -14
+     },
+     {
+      "p": "santo",
+      "min": "20:58",
+      "fta": 0,
+      "pm": -11
+     },
+     {
+      "p": "luchi",
+      "min": "07:47",
+      "fta": 0,
+      "pm": -1
+     },
+     {
+      "p": "betti",
+      "min": "24:24",
+      "fta": 2,
+      "pm": -19
+     },
+     {
+      "p": "enri",
+      "min": "15:20",
+      "fta": 5,
+      "pm": -8
+     },
+     {
+      "p": "cape",
+      "min": "14:18",
+      "fta": 3,
+      "pm": -10
+     },
+     {
+      "p": "galbio",
+      "min": "14:54",
+      "fta": 0,
+      "pm": -7
+     },
+     {
+      "p": "tia",
+      "min": "28:36",
+      "fta": 0,
+      "pm": -22
+     },
+     {
+      "p": "josia",
+      "min": "15:57",
+      "fta": 2,
+      "pm": -18
+     }
+    ]
+   },
    "recap": {
     "source": "caption Instagram",
     "headline": "Serata storta a La Valletta Brianza: Rovagnate le mette tutte, finisce 84-56",
@@ -2123,6 +2199,237 @@ window.BOLLITI = {
     "opponent_3pt_made": null,
     "team_photo": "/img/foto/partita-8.jpg",
     "instagram_post": "https://www.instagram.com/p/DgADAddkQIg/"
+   }
+  },
+  {
+   "round": 9,
+   "date": "2026-11-27",
+   "home": true,
+   "opponent": "D'Avino Mandello Lario",
+   "score": {
+    "bolliti": 74,
+    "opponent": 75
+   },
+   "result": "L",
+   "overtime": true,
+   "quarters": {
+    "bolliti": [
+     21,
+     15,
+     14,
+     17,
+     7
+    ],
+    "opponent": [
+     20,
+     17,
+     9,
+     21,
+     8
+    ]
+   },
+   "bench_as_staff": [],
+   "stats": [
+    {
+     "p": "nico",
+     "n": 2,
+     "s": false,
+     "pts": 4,
+     "p2": 2,
+     "p3": 0,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "ragno-violino",
+     "n": 7,
+     "s": false,
+     "pts": 9,
+     "p2": 0,
+     "p3": 3,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "pizza",
+     "n": 8,
+     "s": true,
+     "pts": 12,
+     "p2": 6,
+     "p3": 0,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "il-grigio",
+     "n": 9,
+     "s": false,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "bobby",
+     "n": 11,
+     "s": true,
+     "pts": 7,
+     "p2": 3,
+     "p3": 0,
+     "ft": 1,
+     "pf": 3
+    },
+    {
+     "p": "wade",
+     "n": 13,
+     "s": false,
+     "pts": 8,
+     "p2": 2,
+     "p3": 1,
+     "ft": 1,
+     "pf": 1
+    },
+    {
+     "p": "santo",
+     "n": 17,
+     "s": false,
+     "pts": 5,
+     "p2": 2,
+     "p3": 0,
+     "ft": 1,
+     "pf": 4
+    },
+    {
+     "p": "enri",
+     "n": 20,
+     "s": true,
+     "pts": 9,
+     "p2": 3,
+     "p3": 1,
+     "ft": 0,
+     "pf": 4
+    },
+    {
+     "p": "galbio",
+     "n": 24,
+     "s": false,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "tia",
+     "n": 25,
+     "s": true,
+     "pts": 10,
+     "p2": 2,
+     "p3": 2,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "josia",
+     "n": 27,
+     "s": false,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "giannino",
+     "n": 33,
+     "s": true,
+     "pts": 4,
+     "p2": 2,
+     "p3": 0,
+     "ft": 0,
+     "pf": 3
+    }
+   ],
+   "app": {
+    "flow": null,
+    "players": [
+     {
+      "p": "nico",
+      "min": "26:06",
+      "fta": 0,
+      "pm": 2
+     },
+     {
+      "p": "ragno-violino",
+      "min": "26:25",
+      "fta": 1,
+      "pm": 4
+     },
+     {
+      "p": "pizza",
+      "min": "22:02",
+      "fta": 0,
+      "pm": -5
+     },
+     {
+      "p": "il-grigio",
+      "min": "11:41",
+      "fta": 0,
+      "pm": 11
+     },
+     {
+      "p": "bobby",
+      "min": "14:43",
+      "fta": 1,
+      "pm": -3
+     },
+     {
+      "p": "wade",
+      "min": "10:40",
+      "fta": 2,
+      "pm": 10
+     },
+     {
+      "p": "santo",
+      "min": "29:14",
+      "fta": 2,
+      "pm": -7
+     },
+     {
+      "p": "enri",
+      "min": "30:06",
+      "fta": 2,
+      "pm": -9
+     },
+     {
+      "p": "galbio",
+      "min": "02:30",
+      "fta": 0,
+      "pm": -2
+     },
+     {
+      "p": "tia",
+      "min": "28:29",
+      "fta": 0,
+      "pm": -14
+     },
+     {
+      "p": "josia",
+      "min": "16:36",
+      "fta": 0,
+      "pm": 12
+     },
+     {
+      "p": "giannino",
+      "min": "06:28",
+      "fta": 0,
+      "pm": -4
+     }
+    ]
+   },
+   "recap": {
+    "team_photo": "/img/foto/partita-9.jpg"
    }
   }
  ],
@@ -2320,162 +2627,162 @@ window.BOLLITI = {
   }
  ],
  "standings": {
-  "updated": "2026-11-23",
-  "after_round": 8,
+  "updated": "2026-12-01",
+  "after_round": 9,
   "source": "FIP – Dettaglio giornata, DR3 girone C",
   "rows": [
    {
     "pos": 1,
-    "team": "D'Avino Mandello",
-    "pts": 12,
-    "g": 8,
-    "w": 6,
-    "l": 2,
-    "pf": 521,
-    "pa": 506,
+    "team": "Basket Sovico",
+    "pts": 16,
+    "g": 9,
+    "w": 8,
+    "l": 1,
+    "pf": 616,
+    "pa": 507,
     "us": false
    },
    {
     "pos": 2,
-    "team": "Lambers Triuggio",
-    "pts": 12,
-    "g": 8,
-    "w": 6,
+    "team": "D'Avino Mandello",
+    "pts": 14,
+    "g": 9,
+    "w": 7,
     "l": 2,
-    "pf": 492,
-    "pa": 404,
+    "pf": 596,
+    "pa": 580,
     "us": false
    },
    {
     "pos": 3,
-    "team": "Basket Sovico",
-    "pts": 12,
-    "g": 7,
-    "w": 6,
-    "l": 1,
-    "pf": 461,
-    "pa": 380,
+    "team": "Campagnola Don Bosco",
+    "pts": 14,
+    "g": 9,
+    "w": 7,
+    "l": 2,
+    "pf": 533,
+    "pa": 463,
     "us": false
    },
    {
     "pos": 4,
-    "team": "Campagnola Don Bosco",
+    "team": "Lambers Triuggio",
     "pts": 12,
-    "g": 8,
+    "g": 9,
     "w": 6,
-    "l": 2,
-    "pf": 469,
-    "pa": 420,
+    "l": 3,
+    "pf": 544,
+    "pa": 468,
     "us": false
    },
    {
     "pos": 5,
     "team": "Basket Biassono",
-    "pts": 10,
-    "g": 8,
-    "w": 5,
+    "pts": 12,
+    "g": 9,
+    "w": 6,
     "l": 3,
-    "pf": 481,
-    "pa": 444,
+    "pf": 553,
+    "pa": 501,
     "us": false
    },
    {
     "pos": 6,
     "team": "Bolliti Almenno",
     "pts": 8,
-    "g": 8,
+    "g": 9,
     "w": 4,
-    "l": 4,
-    "pf": 493,
-    "pa": 519,
+    "l": 5,
+    "pf": 567,
+    "pa": 594,
     "us": true
    },
    {
     "pos": 7,
-    "team": "Aurora S. Francesco",
+    "team": "Rhinos Robbiate",
     "pts": 8,
-    "g": 7,
+    "g": 9,
     "w": 4,
-    "l": 3,
-    "pf": 423,
-    "pa": 359,
+    "l": 5,
+    "pf": 622,
+    "pa": 549,
     "us": false
    },
    {
     "pos": 8,
-    "team": "Pol. Besanese",
+    "team": "ARS Rovagnate",
     "pts": 8,
-    "g": 8,
+    "g": 9,
     "w": 4,
-    "l": 4,
-    "pf": 508,
-    "pa": 479,
+    "l": 5,
+    "pf": 606,
+    "pa": 631,
     "us": false
    },
    {
     "pos": 9,
-    "team": "B3 Basket Mapello",
+    "team": "Aurora S. Francesco",
     "pts": 8,
-    "g": 8,
+    "g": 9,
     "w": 4,
-    "l": 4,
-    "pf": 499,
-    "pa": 488,
+    "l": 5,
+    "pf": 543,
+    "pa": 507,
     "us": false
    },
    {
     "pos": 10,
-    "team": "Rhinos Robbiate",
-    "pts": 6,
-    "g": 8,
-    "w": 3,
+    "team": "Pol. Besanese",
+    "pts": 8,
+    "g": 9,
+    "w": 4,
     "l": 5,
-    "pf": 546,
-    "pa": 495,
+    "pf": 569,
+    "pa": 562,
     "us": false
    },
    {
     "pos": 11,
-    "team": "ARS Rovagnate",
-    "pts": 6,
-    "g": 8,
-    "w": 3,
+    "team": "B3 Basket Mapello",
+    "pts": 8,
+    "g": 9,
+    "w": 4,
     "l": 5,
-    "pf": 529,
-    "pa": 564,
+    "pf": 556,
+    "pa": 560,
     "us": false
    },
    {
     "pos": 12,
-    "team": "Carpe Diem Basket",
-    "pts": 4,
-    "g": 8,
-    "w": 2,
+    "team": "G.S. Due VI Galbiate",
+    "pts": 6,
+    "g": 9,
+    "w": 3,
     "l": 6,
-    "pf": 412,
-    "pa": 552,
+    "pf": 538,
+    "pa": 575,
     "us": false
    },
    {
     "pos": 13,
-    "team": "G.S. Due VI Galbiate",
+    "team": "Carpe Diem Basket",
     "pts": 4,
-    "g": 8,
+    "g": 9,
     "w": 2,
-    "l": 6,
-    "pf": 474,
-    "pa": 523,
+    "l": 7,
+    "pf": 455,
+    "pa": 616,
     "us": false
    },
    {
     "pos": 14,
     "team": "Pol. Monticellese",
     "pts": 0,
-    "g": 8,
+    "g": 9,
     "w": 0,
-    "l": 8,
-    "pf": 366,
-    "pa": 541,
+    "l": 9,
+    "pf": 433,
+    "pa": 618,
     "us": false
    }
   ]
@@ -2530,6 +2837,7 @@ window.BOLLITI = {
   "partita-7",
   "partita-7-2",
   "partita-8",
+  "partita-9",
   "sponsor-edil-damano",
   "sponsor-la-fioreria"
  ]
