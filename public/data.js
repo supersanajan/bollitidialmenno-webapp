@@ -2854,7 +2854,9 @@ window.BOLLITI = {
    "photo": "/img/foto/banchetto-6.jpg",
    "gallery": [
     "/img/foto/banchetto-6-2.jpg"
-   ]
+   ],
+   "date": "2026-11-25",
+   "weekday": "mercoledì"
   }
  ],
  "standings": {
