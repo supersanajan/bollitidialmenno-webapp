@@ -2851,7 +2851,10 @@ window.BOLLITI = {
    "judge_highlight": "pulled pork fatto in casa, speziato il giusto e tenerissimo, con un cavolo cappuccio da applausi; due torte fatte in casa",
    "judge_minus": "mancava una salsina nel panino",
    "instagram_post": "https://www.instagram.com/p/DgpThpUkSdn/",
-   "photo": "/img/foto/banchetto-6.jpg"
+   "photo": "/img/foto/banchetto-6.jpg",
+   "gallery": [
+    "/img/foto/banchetto-6-2.jpg"
+   ]
   }
  ],
  "standings": {
@@ -3056,6 +3059,7 @@ window.BOLLITI = {
   "banchetto-3",
   "banchetto-4",
   "banchetto-6",
+  "banchetto-6-2",
   "merch-felpa",
   "partita-1",
   "partita-10",
