@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-09"
  },
  "players": [
   {
@@ -2464,6 +2464,167 @@ window.BOLLITI = {
     "team_photo": "/img/foto/partita-9.jpg",
     "instagram_post": "https://www.instagram.com/p/DgYErVskYvi/"
    }
+  },
+  {
+   "round": 10,
+   "date": "2026-12-04",
+   "home": false,
+   "opponent": "Polisportiva Monticellese",
+   "score": {
+    "bolliti": 61,
+    "opponent": 41
+   },
+   "result": "W",
+   "overtime": false,
+   "quarters": {
+    "bolliti": [
+     17,
+     11,
+     13,
+     20
+    ],
+    "opponent": [
+     9,
+     15,
+     9,
+     8
+    ]
+   },
+   "bench_as_staff": [],
+   "stats": [
+    {
+     "p": "nico",
+     "n": 2,
+     "s": false,
+     "pts": 7,
+     "p2": 2,
+     "p3": 0,
+     "ft": 3,
+     "pf": 3
+    },
+    {
+     "p": "ragno-violino",
+     "n": 7,
+     "s": false,
+     "pts": 9,
+     "p2": 0,
+     "p3": 3,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "il-grigio",
+     "n": 9,
+     "s": true,
+     "pts": 6,
+     "p2": 0,
+     "p3": 2,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "wade",
+     "n": 13,
+     "s": true,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "santo",
+     "n": 17,
+     "s": true,
+     "pts": 9,
+     "p2": 1,
+     "p3": 1,
+     "ft": 4,
+     "pf": 3
+    },
+    {
+     "p": "luchi",
+     "n": 18,
+     "s": false,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "enri",
+     "n": 20,
+     "s": true,
+     "pts": 8,
+     "p2": 2,
+     "p3": 1,
+     "ft": 1,
+     "pf": 0
+    },
+    {
+     "p": "tia",
+     "n": 25,
+     "s": true,
+     "pts": 4,
+     "p2": 2,
+     "p3": 0,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "josia",
+     "n": 27,
+     "s": false,
+     "pts": 9,
+     "p2": 0,
+     "p3": 3,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "giannino",
+     "n": 33,
+     "s": false,
+     "pts": 9,
+     "p2": 2,
+     "p3": 0,
+     "ft": 5,
+     "pf": 4
+    }
+   ],
+   "app": null,
+   "recap": {
+    "source": "caption Instagram",
+    "headline": "Vittoria convincente a Monticello: l'allungo nell'ultimo quarto vale il +20",
+    "running_score": [
+     "17-9",
+     "28-24",
+     "41-33",
+     "61-41"
+    ],
+    "moments": [
+     {
+      "q": "Q1",
+      "text": "Buon avvio dei ragazzi di Aiolfi: circolazione di palla e buone percentuali da fuori, 17-9 dopo dieci minuti."
+     },
+     {
+      "q": "Q2",
+      "text": "Qualcosa si inceppa in attacco e la difesa non è brillante: Monticello ricuce e all'intervallo è 28-24."
+     },
+     {
+      "q": "Q3",
+      "text": "La partita resta sotto controllo: 41-33 a dieci minuti dalla fine."
+     },
+     {
+      "q": "Q4",
+      "text": "Allungo decisivo nei primi 4 minuti dell'ultimo quarto (20-8 il parziale), poi solo gestione fino al 61-41. E tutti a mangiarsi un bel panino."
+     }
+    ],
+    "opponent_3pt_made": null,
+    "team_photo": "/img/foto/partita-10.jpg",
+    "instagram_post": "https://www.instagram.com/p/Dgm5aO5kRMc/"
+   }
   }
  ],
  "discipline": {
@@ -2657,165 +2818,199 @@ window.BOLLITI = {
    "judge_highlight": "lasagne alle verdure, molto saporite e dal gusto deciso; torna la torta al limone",
    "judge_minus": "meno originale dei banchetti precedenti",
    "photo": "/img/foto/banchetto-4.jpg"
+  },
+  {
+   "id": 6,
+   "chef": "cape",
+   "chosen_by": "sceriffo",
+   "judge": "luchi",
+   "menu": {
+    "primo": [
+     "panini con pulled pork fatto in casa (oltre 40 panini)"
+    ],
+    "contorno": [
+     "cavolo cappuccio",
+     "formaggio"
+    ],
+    "dolce": [
+     "torta al limone fatta in casa",
+     "torta alla marmellata fatta in casa"
+    ],
+    "bevande": [
+     "birra",
+     "Coca-Cola"
+    ]
+   },
+   "tags": [
+    "home made",
+    "pulled pork",
+    "novità assoluta"
+   ],
+   "vote": 9.5,
+   "vote_label": null,
+   "judge_highlight": "pulled pork fatto in casa, speziato il giusto e tenerissimo, con un cavolo cappuccio da applausi; due torte fatte in casa",
+   "judge_minus": "mancava una salsina nel panino",
+   "instagram_post": "https://www.instagram.com/p/DgpThpUkSdn/",
+   "photo": "/img/foto/banchetto-6.jpg"
   }
  ],
  "standings": {
-  "updated": "2026-12-01",
-  "after_round": 9,
+  "updated": "2026-12-09",
+  "after_round": 10,
   "source": "FIP – Dettaglio giornata, DR3 girone C",
   "rows": [
    {
     "pos": 1,
     "team": "Basket Sovico",
-    "pts": 16,
-    "g": 9,
-    "w": 8,
+    "pts": 18,
+    "g": 10,
+    "w": 9,
     "l": 1,
-    "pf": 616,
-    "pa": 507,
+    "pf": 704,
+    "pa": 564,
     "us": false
    },
    {
     "pos": 2,
-    "team": "D'Avino Mandello",
-    "pts": 14,
-    "g": 9,
-    "w": 7,
+    "team": "Campagnola Don Bosco",
+    "pts": 16,
+    "g": 10,
+    "w": 8,
     "l": 2,
-    "pf": 596,
-    "pa": 580,
+    "pf": 598,
+    "pa": 516,
     "us": false
    },
    {
     "pos": 3,
-    "team": "Campagnola Don Bosco",
+    "team": "Basket Biassono",
     "pts": 14,
-    "g": 9,
+    "g": 10,
     "w": 7,
-    "l": 2,
-    "pf": 533,
-    "pa": 463,
+    "l": 3,
+    "pf": 607,
+    "pa": 552,
     "us": false
    },
    {
     "pos": 4,
-    "team": "Lambers Triuggio",
-    "pts": 12,
-    "g": 9,
-    "w": 6,
+    "team": "D'Avino Mandello",
+    "pts": 14,
+    "g": 10,
+    "w": 7,
     "l": 3,
-    "pf": 544,
-    "pa": 468,
+    "pf": 647,
+    "pa": 634,
     "us": false
    },
    {
     "pos": 5,
-    "team": "Basket Biassono",
+    "team": "Lambers Triuggio",
     "pts": 12,
-    "g": 9,
+    "g": 10,
     "w": 6,
-    "l": 3,
-    "pf": 553,
-    "pa": 501,
+    "l": 4,
+    "pf": 608,
+    "pa": 542,
     "us": false
    },
    {
     "pos": 6,
     "team": "Bolliti Almenno",
-    "pts": 8,
-    "g": 9,
-    "w": 4,
+    "pts": 10,
+    "g": 10,
+    "w": 5,
     "l": 5,
-    "pf": 567,
-    "pa": 594,
+    "pf": 628,
+    "pa": 635,
     "us": true
    },
    {
     "pos": 7,
-    "team": "Rhinos Robbiate",
-    "pts": 8,
-    "g": 9,
-    "w": 4,
+    "team": "Pol. Besanese",
+    "pts": 10,
+    "g": 10,
+    "w": 5,
     "l": 5,
-    "pf": 622,
-    "pa": 549,
+    "pf": 649,
+    "pa": 623,
     "us": false
    },
    {
     "pos": 8,
-    "team": "ARS Rovagnate",
-    "pts": 8,
-    "g": 9,
-    "w": 4,
+    "team": "Rhinos Robbiate",
+    "pts": 10,
+    "g": 10,
+    "w": 5,
     "l": 5,
-    "pf": 606,
-    "pa": 631,
+    "pf": 696,
+    "pa": 613,
     "us": false
    },
    {
     "pos": 9,
-    "team": "Aurora S. Francesco",
-    "pts": 8,
-    "g": 9,
-    "w": 4,
+    "team": "B3 Basket Mapello",
+    "pts": 10,
+    "g": 10,
+    "w": 5,
     "l": 5,
-    "pf": 543,
-    "pa": 507,
+    "pf": 624,
+    "pa": 627,
     "us": false
    },
    {
     "pos": 10,
-    "team": "Pol. Besanese",
+    "team": "Aurora S. Francesco",
     "pts": 8,
-    "g": 9,
+    "g": 10,
     "w": 4,
-    "l": 5,
-    "pf": 569,
-    "pa": 562,
+    "l": 6,
+    "pf": 610,
+    "pa": 575,
     "us": false
    },
    {
     "pos": 11,
-    "team": "B3 Basket Mapello",
+    "team": "ARS Rovagnate",
     "pts": 8,
-    "g": 9,
+    "g": 10,
     "w": 4,
-    "l": 5,
-    "pf": 556,
-    "pa": 560,
+    "l": 6,
+    "pf": 663,
+    "pa": 719,
     "us": false
    },
    {
     "pos": 12,
     "team": "G.S. Due VI Galbiate",
     "pts": 6,
-    "g": 9,
+    "g": 10,
     "w": 3,
-    "l": 6,
-    "pf": 538,
-    "pa": 575,
+    "l": 7,
+    "pf": 591,
+    "pa": 640,
     "us": false
    },
    {
     "pos": 13,
     "team": "Carpe Diem Basket",
     "pts": 4,
-    "g": 9,
+    "g": 10,
     "w": 2,
-    "l": 7,
-    "pf": 455,
-    "pa": 616,
+    "l": 8,
+    "pf": 516,
+    "pa": 696,
     "us": false
    },
    {
     "pos": 14,
     "team": "Pol. Monticellese",
     "pts": 0,
-    "g": 9,
+    "g": 10,
     "w": 0,
-    "l": 9,
-    "pf": 433,
-    "pa": 618,
+    "l": 10,
+    "pf": 474,
+    "pa": 679,
     "us": false
    }
   ]
@@ -2860,8 +3055,10 @@ window.BOLLITI = {
   "banchetto-2-4",
   "banchetto-3",
   "banchetto-4",
+  "banchetto-6",
   "merch-felpa",
   "partita-1",
+  "partita-10",
   "partita-2",
   "partita-3",
   "partita-4",
