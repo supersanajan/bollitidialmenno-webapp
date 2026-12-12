@@ -2879,7 +2879,7 @@ window.BOLLITI = {
      }
     ],
     "opponent_3pt_made": 5,
-    "team_photo": null,
+    "team_photo": "/img/foto/partita-11.jpg",
     "instagram_post": null
    }
   }
@@ -3322,6 +3322,7 @@ window.BOLLITI = {
   "merch-felpa",
   "partita-1",
   "partita-10",
+  "partita-11",
   "partita-2",
   "partita-3",
   "partita-4",
