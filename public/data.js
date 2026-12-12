@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-12-09"
+  "updated": "2026-12-12"
  },
  "players": [
   {
@@ -2625,6 +2625,263 @@ window.BOLLITI = {
     "team_photo": "/img/foto/partita-10.jpg",
     "instagram_post": "https://www.instagram.com/p/Dgm5aO5kRMc/"
    }
+  },
+  {
+   "round": 11,
+   "date": "2026-12-11",
+   "home": true,
+   "opponent": "Campagnola Don Bosco",
+   "score": {
+    "bolliti": 75,
+    "opponent": 66
+   },
+   "result": "W",
+   "overtime": false,
+   "quarters": {
+    "bolliti": [
+     23,
+     25,
+     12,
+     15
+    ],
+    "opponent": [
+     19,
+     8,
+     10,
+     29
+    ]
+   },
+   "bench_as_staff": [],
+   "stats": [
+    {
+     "p": "nico",
+     "n": 2,
+     "s": false,
+     "pts": 2,
+     "p2": 1,
+     "p3": 0,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "ragno-violino",
+     "n": 7,
+     "s": false,
+     "pts": 12,
+     "p2": 0,
+     "p3": 4,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "pizza",
+     "n": 8,
+     "s": false,
+     "pts": 10,
+     "p2": 1,
+     "p3": 1,
+     "ft": 5,
+     "pf": 1
+    },
+    {
+     "p": "il-grigio",
+     "n": 9,
+     "s": false,
+     "pts": 6,
+     "p2": 0,
+     "p3": 2,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "wade",
+     "n": 13,
+     "s": false,
+     "pts": 7,
+     "p2": 2,
+     "p3": 1,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "luchi",
+     "n": 18,
+     "s": false,
+     "pts": 3,
+     "p2": 0,
+     "p3": 0,
+     "ft": 3,
+     "pf": 0
+    },
+    {
+     "p": "betti",
+     "n": 19,
+     "s": true,
+     "pts": 7,
+     "p2": 3,
+     "p3": 0,
+     "ft": 1,
+     "pf": 5
+    },
+    {
+     "p": "enri",
+     "n": 20,
+     "s": true,
+     "pts": 2,
+     "p2": 1,
+     "p3": 0,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "galbio",
+     "n": 24,
+     "s": false,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "tia",
+     "n": 25,
+     "s": true,
+     "pts": 7,
+     "p2": 2,
+     "p3": 0,
+     "ft": 3,
+     "pf": 3
+    },
+    {
+     "p": "josia",
+     "n": 27,
+     "s": true,
+     "pts": 6,
+     "p2": 0,
+     "p3": 2,
+     "ft": 0,
+     "pf": 1
+    },
+    {
+     "p": "giannino",
+     "n": 33,
+     "s": true,
+     "pts": 10,
+     "p2": 2,
+     "p3": 1,
+     "ft": 3,
+     "pf": 4
+    }
+   ],
+   "app": {
+    "flow": null,
+    "players": [
+     {
+      "p": "nico",
+      "min": "08:11",
+      "fta": 0,
+      "pm": 11
+     },
+     {
+      "p": "ragno-violino",
+      "min": "21:26",
+      "fta": 0,
+      "pm": 2
+     },
+     {
+      "p": "pizza",
+      "min": "16:43",
+      "fta": 5,
+      "pm": 7
+     },
+     {
+      "p": "il-grigio",
+      "min": "16:22",
+      "fta": 1,
+      "pm": 6
+     },
+     {
+      "p": "wade",
+      "min": "17:40",
+      "fta": 0,
+      "pm": 13
+     },
+     {
+      "p": "luchi",
+      "min": "17:59",
+      "fta": 4,
+      "pm": 14
+     },
+     {
+      "p": "betti",
+      "min": "24:53",
+      "fta": 2,
+      "pm": -14
+     },
+     {
+      "p": "enri",
+      "min": "10:38",
+      "fta": 0,
+      "pm": -15
+     },
+     {
+      "p": "galbio",
+      "min": "06:45",
+      "fta": 0,
+      "pm": -2
+     },
+     {
+      "p": "tia",
+      "min": "28:34",
+      "fta": 4,
+      "pm": 2
+     },
+     {
+      "p": "josia",
+      "min": "13:16",
+      "fta": 0,
+      "pm": 10
+     },
+     {
+      "p": "giannino",
+      "min": "17:33",
+      "fta": 4,
+      "pm": 8
+     }
+    ]
+   },
+   "recap": {
+    "source": "referto e app (caption Instagram non ancora disponibile)",
+    "headline": "Colpo contro la seconda della classe: +21 all'intervallo, Campagnola rientra ma il 75-66 resta nostro",
+    "running_score": [
+     "23-19",
+     "48-27",
+     "60-37",
+     "75-66"
+    ],
+    "moments": [
+     {
+      "q": "Q1",
+      "text": "Avvio a ritmo alto: 23-19 dopo dieci minuti."
+     },
+     {
+      "q": "Q2",
+      "text": "Secondo quarto da 25-8: all'intervallo è 48-27."
+     },
+     {
+      "q": "Q3",
+      "text": "Margine che regge: 60-37 a dieci minuti dalla fine."
+     },
+     {
+      "q": "Q4",
+      "text": "Campagnola prova la rimonta con un ultimo quarto da 29-15, ma il vantaggio basta: finisce 75-66. Ragno Violino il migliore con 4 triple."
+     }
+    ],
+    "opponent_3pt_made": 5,
+    "team_photo": null,
+    "instagram_post": null
+   }
   }
  ],
  "discipline": {
@@ -2860,19 +3117,19 @@ window.BOLLITI = {
   }
  ],
  "standings": {
-  "updated": "2026-12-09",
-  "after_round": 10,
-  "source": "FIP – Dettaglio giornata, DR3 girone C",
+  "updated": "2026-12-12",
+  "after_round": 11,
+  "source": "FIP – risultati giornata 11, DR3 girone C (contano solo i risultati ufficiali: Bolliti-Campagnola e altre 3 gare dell'11ª ancora ufficiose, Aurora-Mandello il 13/12)",
   "rows": [
    {
     "pos": 1,
     "team": "Basket Sovico",
-    "pts": 18,
-    "g": 10,
-    "w": 9,
+    "pts": 20,
+    "g": 11,
+    "w": 10,
     "l": 1,
-    "pf": 704,
-    "pa": 564,
+    "pf": 785,
+    "pa": 640,
     "us": false
    },
    {
@@ -2889,12 +3146,12 @@ window.BOLLITI = {
    {
     "pos": 3,
     "team": "Basket Biassono",
-    "pts": 14,
-    "g": 10,
-    "w": 7,
+    "pts": 16,
+    "g": 11,
+    "w": 8,
     "l": 3,
-    "pf": 607,
-    "pa": 552,
+    "pf": 668,
+    "pa": 610,
     "us": false
    },
    {
@@ -2912,11 +3169,11 @@ window.BOLLITI = {
     "pos": 5,
     "team": "Lambers Triuggio",
     "pts": 12,
-    "g": 10,
+    "g": 11,
     "w": 6,
-    "l": 4,
-    "pf": 608,
-    "pa": 542,
+    "l": 5,
+    "pf": 666,
+    "pa": 603,
     "us": false
    },
    {
@@ -2956,11 +3213,11 @@ window.BOLLITI = {
     "pos": 9,
     "team": "B3 Basket Mapello",
     "pts": 10,
-    "g": 10,
+    "g": 11,
     "w": 5,
-    "l": 5,
-    "pf": 624,
-    "pa": 627,
+    "l": 6,
+    "pf": 700,
+    "pa": 708,
     "us": false
    },
    {
