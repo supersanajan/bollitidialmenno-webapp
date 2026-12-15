@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-12-12"
+  "updated": "2026-12-16"
  },
  "players": [
   {
@@ -3117,9 +3117,9 @@ window.BOLLITI = {
   }
  ],
  "standings": {
-  "updated": "2026-12-12",
+  "updated": "2026-12-16",
   "after_round": 11,
-  "source": "FIP – risultati giornata 11, DR3 girone C (contano solo i risultati ufficiali: Bolliti-Campagnola e altre 3 gare dell'11ª ancora ufficiose, Aurora-Mandello il 13/12)",
+  "source": "FIP – Dettaglio giornata 11, DR3 girone C (tutte le gare dell'11ª ufficiali)",
   "rows": [
    {
     "pos": 1,
@@ -3136,11 +3136,11 @@ window.BOLLITI = {
     "pos": 2,
     "team": "Campagnola Don Bosco",
     "pts": 16,
-    "g": 10,
+    "g": 11,
     "w": 8,
-    "l": 2,
-    "pf": 598,
-    "pa": 516,
+    "l": 3,
+    "pf": 664,
+    "pa": 591,
     "us": false
    },
    {
@@ -3158,15 +3158,26 @@ window.BOLLITI = {
     "pos": 4,
     "team": "D'Avino Mandello",
     "pts": 14,
-    "g": 10,
+    "g": 11,
     "w": 7,
-    "l": 3,
-    "pf": 647,
-    "pa": 634,
+    "l": 4,
+    "pf": 697,
+    "pa": 707,
     "us": false
    },
    {
     "pos": 5,
+    "team": "Rhinos Robbiate",
+    "pts": 12,
+    "g": 11,
+    "w": 6,
+    "l": 5,
+    "pf": 759,
+    "pa": 670,
+    "us": false
+   },
+   {
+    "pos": 6,
     "team": "Lambers Triuggio",
     "pts": 12,
     "g": 11,
@@ -3177,40 +3188,18 @@ window.BOLLITI = {
     "us": false
    },
    {
-    "pos": 6,
+    "pos": 7,
     "team": "Bolliti Almenno",
-    "pts": 10,
-    "g": 10,
-    "w": 5,
+    "pts": 12,
+    "g": 11,
+    "w": 6,
     "l": 5,
-    "pf": 628,
-    "pa": 635,
+    "pf": 703,
+    "pa": 701,
     "us": true
    },
    {
-    "pos": 7,
-    "team": "Pol. Besanese",
-    "pts": 10,
-    "g": 10,
-    "w": 5,
-    "l": 5,
-    "pf": 649,
-    "pa": 623,
-    "us": false
-   },
-   {
     "pos": 8,
-    "team": "Rhinos Robbiate",
-    "pts": 10,
-    "g": 10,
-    "w": 5,
-    "l": 5,
-    "pf": 696,
-    "pa": 613,
-    "us": false
-   },
-   {
-    "pos": 9,
     "team": "B3 Basket Mapello",
     "pts": 10,
     "g": 11,
@@ -3221,58 +3210,69 @@ window.BOLLITI = {
     "us": false
    },
    {
-    "pos": 10,
+    "pos": 9,
     "team": "Aurora S. Francesco",
-    "pts": 8,
-    "g": 10,
-    "w": 4,
+    "pts": 10,
+    "g": 11,
+    "w": 5,
     "l": 6,
-    "pf": 610,
-    "pa": 575,
+    "pf": 683,
+    "pa": 625,
+    "us": false
+   },
+   {
+    "pos": 10,
+    "team": "ARS Rovagnate",
+    "pts": 10,
+    "g": 11,
+    "w": 5,
+    "l": 6,
+    "pf": 739,
+    "pa": 789,
     "us": false
    },
    {
     "pos": 11,
-    "team": "ARS Rovagnate",
-    "pts": 8,
-    "g": 10,
-    "w": 4,
+    "team": "Pol. Besanese",
+    "pts": 10,
+    "g": 11,
+    "w": 5,
     "l": 6,
-    "pf": 663,
-    "pa": 719,
+    "pf": 706,
+    "pa": 686,
     "us": false
    },
    {
     "pos": 12,
     "team": "G.S. Due VI Galbiate",
-    "pts": 6,
-    "g": 10,
-    "w": 3,
+    "pts": 8,
+    "g": 11,
+    "w": 4,
     "l": 7,
-    "pf": 591,
-    "pa": 640,
+    "pf": 660,
+    "pa": 690,
     "us": false
    },
    {
     "pos": 13,
     "team": "Carpe Diem Basket",
     "pts": 4,
-    "g": 10,
+    "g": 11,
     "w": 2,
-    "l": 8,
-    "pf": 516,
-    "pa": 696,
+    "l": 9,
+    "pf": 586,
+    "pa": 772,
     "us": false
    },
    {
     "pos": 14,
     "team": "Pol. Monticellese",
     "pts": 0,
-    "g": 10,
+    "g": 11,
     "w": 0,
-    "l": 10,
-    "pf": 474,
-    "pa": 679,
+    "l": 11,
+    "pf": 524,
+    "pa": 748,
     "us": false
    }
   ]
