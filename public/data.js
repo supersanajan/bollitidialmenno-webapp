@@ -3148,7 +3148,8 @@ window.BOLLITI = {
    "instagram_post": "https://www.instagram.com/p/Dg-m2wBkXVW/",
    "photo": "/img/foto/banchetto-7.jpg",
    "gallery": [
-    "/img/foto/banchetto-7-2.jpg"
+    "/img/foto/banchetto-7-2.jpg",
+    "/img/foto/banchetto-7-3.jpg"
    ]
   }
  ],
@@ -3357,6 +3358,7 @@ window.BOLLITI = {
   "banchetto-6-2",
   "banchetto-7",
   "banchetto-7-2",
+  "banchetto-7-3",
   "merch-felpa",
   "partita-1",
   "partita-10",
