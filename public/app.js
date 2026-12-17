@@ -348,7 +348,7 @@
           '<span class="pts">' + s.pts + '</span><span>' + s.p2 + '</span><span>' + s.p3 + '</span><span>' + s.ft + '</span><span class="' + (s.pf >= 5 ? 'foul-out' : 'muted') + '">' + s.pf + '</span></div>';
       }).join('') +
       '<div class="tb total"><span>Totale</span><span class="pts gold">' + g.score.bolliti + '</span><span>' + tot.p2 + '</span><span>' + tot.p3 + '</span><span>' + tot.ft + '</span><span>' + tot.pf + '</span></div></div>' +
-      '<span class="small" style="font-size:12px;margin-top:6px">Canestri segnati dal referto.' + (fouled.length ? ' Usciti per 5 falli: ' + esc(fouled.join(' e ')) + '.' : '') + '</span></section>';
+      '<span class="small" style="font-size:12px;margin-top:6px">' + esc(g.stats_note || 'Canestri segnati dal referto.') + (fouled.length ? ' Usciti per 5 falli: ' + esc(fouled.join(' e ')) + '.' : '') + '</span></section>';
 
     if (g.app) {
       var ftm = sum(g.stats.map(function (x) { return x.ft; })), fta = sum(g.app.players.map(function (x) { return x.fta || 0; }));

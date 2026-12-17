@@ -2657,8 +2657,8 @@ window.BOLLITI = {
      "p": "nico",
      "n": 2,
      "s": false,
-     "pts": 2,
-     "p2": 1,
+     "pts": 0,
+     "p2": 0,
      "p3": 0,
      "ft": 0,
      "pf": 2
@@ -2677,9 +2677,9 @@ window.BOLLITI = {
      "p": "pizza",
      "n": 8,
      "s": false,
-     "pts": 10,
-     "p2": 1,
-     "p3": 1,
+     "pts": 15,
+     "p2": 2,
+     "p3": 2,
      "ft": 5,
      "pf": 1
     },
@@ -2697,8 +2697,8 @@ window.BOLLITI = {
      "p": "wade",
      "n": 13,
      "s": false,
-     "pts": 7,
-     "p2": 2,
+     "pts": 5,
+     "p2": 1,
      "p3": 1,
      "ft": 0,
      "pf": 3
@@ -2747,8 +2747,8 @@ window.BOLLITI = {
      "p": "tia",
      "n": 25,
      "s": true,
-     "pts": 7,
-     "p2": 2,
+     "pts": 9,
+     "p2": 3,
      "p3": 0,
      "ft": 3,
      "pf": 3
@@ -2767,9 +2767,9 @@ window.BOLLITI = {
      "p": "giannino",
      "n": 33,
      "s": true,
-     "pts": 10,
+     "pts": 7,
      "p2": 2,
-     "p3": 1,
+     "p3": 0,
      "ft": 3,
      "pf": 4
     }
@@ -2852,8 +2852,8 @@ window.BOLLITI = {
     ]
    },
    "recap": {
-    "source": "referto e app (caption Instagram non ancora disponibile)",
-    "headline": "Colpo contro la seconda della classe: +21 all'intervallo, Campagnola rientra ma il 75-66 resta nostro",
+    "source": "caption Instagram",
+    "headline": "PDF rosa contro Campagnola: partita dominata, spallata nel secondo quarto e 12 triple",
     "running_score": [
      "23-19",
      "48-27",
@@ -2863,25 +2863,26 @@ window.BOLLITI = {
     "moments": [
      {
       "q": "Q1",
-      "text": "Avvio a ritmo alto: 23-19 dopo dieci minuti."
+      "text": "Primo quarto contratto, con continui scambi di vantaggi: 23-19 dopo dieci minuti."
      },
      {
       "q": "Q2",
-      "text": "Secondo quarto da 25-8: all'intervallo è 48-27."
+      "text": "La spallata decisiva: parziale secco di 25-8, con una gran mano da fuori (saranno 12 triple in tutta la partita), e 48-27 all'intervallo."
      },
      {
       "q": "Q3",
-      "text": "Margine che regge: 60-37 a dieci minuti dalla fine."
+      "text": "I Bolliti gestiscono, Campagnola non riesce a uscirne: si tocca anche il +28 e a dieci minuti dalla fine è 60-37."
      },
      {
       "q": "Q4",
-      "text": "Campagnola prova la rimonta con un ultimo quarto da 29-15, ma il vantaggio basta: finisce 75-66. Ragno Violino il migliore con 4 triple."
+      "text": "Un po' di superficialità dei Bolliti permette a Campagnola di recuperare in parte, ma la prestazione corale resta: 75-66. Pizza il migliore con 15 punti, poi Ragno Violino con 12, tutti da tre."
      }
     ],
     "opponent_3pt_made": 5,
     "team_photo": "/img/foto/partita-11.jpg",
-    "instagram_post": null
-   }
+    "instagram_post": "https://www.instagram.com/p/Dg484_-EWul/"
+   },
+   "stats_note": "Punti dal tabellino della squadra."
   }
  ],
  "discipline": {
