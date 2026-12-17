@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-12-16"
+  "updated": "2026-12-17"
  },
  "players": [
   {
@@ -3114,6 +3114,34 @@ window.BOLLITI = {
    ],
    "date": "2026-11-25",
    "weekday": "mercoledì"
+  },
+  {
+   "id": 7,
+   "date": "2026-12-09",
+   "weekday": "mercoledì",
+   "chef": "ragno-violino",
+   "chosen_by": "sceriffo",
+   "judge": "luchi",
+   "menu": {
+    "primo": [
+     "lasagne e pasta al forno fatte in casa (2 teglie)"
+    ],
+    "dolce": [
+     "torta Kinder al cioccolato bianco",
+     "torta al limone"
+    ]
+   },
+   "tags": [
+    "home made",
+    "lasagne",
+    "torta al limone"
+   ],
+   "vote": 7.25,
+   "vote_text": "7+",
+   "vote_label": null,
+   "judge_highlight": "lasagne e pasta al forno fatte in casa, ottime",
+   "judge_minus": "niente bis, quantità da rivedere, e torta Kinder difficile da tagliare",
+   "instagram_post": "https://www.instagram.com/p/Dg-m2wBkXVW/"
   }
  ],
  "standings": {

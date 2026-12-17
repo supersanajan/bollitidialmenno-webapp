@@ -235,7 +235,7 @@
     if (lb) {
       h += '<section class="card rombi-dark"><div class="row-between"><span class="lbl">Ultimo banchetto</span><a class="link" href="#banchetti">Classifica</a></div>' +
         '<div style="display:flex;align-items:center;gap:14px"><div style="flex:1;min-width:0"><div class="small" style="color:var(--muted)">Chef estratto dallo sceriffo</div><div class="chef-line"><span class="d" style="font-size:44px">' + esc(nick(lb.chef).toUpperCase()) + '</span>' + badge(lb) + '</div><div class="small" style="margin-top:4px">Giudice: ' + esc(nick(lb.judge)) + '</div></div>' +
-        '<div class="vote sm"><span class="d">' + f1(lb.vote) + '</span><span class="d">VOTO</span></div></div>' +
+        '<div class="vote sm"><span class="d">' + voteTxt(lb) + '</span><span class="d">VOTO</span></div></div>' +
         '<div class="chips">' + menuItems(lb).slice(0, 4).map(function (m) { return '<span class="chip">' + esc(m[1]) + '</span>'; }).join('') + '</div>' +
         (pend.length ? '<div class="small">In attesa del giudizio: ' + pend.map(function (b) { return esc(nick(b.chef)); }).join(', ') + '</div>' : '') +
         (function () { var c = debtCount(); return '<a class="li" href="#banchetti" style="border-top:1px solid var(--line);border-bottom:0;padding-top:14px"><span class="gold">' + ICON.beer + '</span><span class="grow"><span class="name">Debiti in sospeso</span><span class="small" style="font-size:12px">' + c.banchetto + (c.banchetto === 1 ? ' banchetto' : ' banchetti') + ' · ' + c.cassa + (c.cassa === 1 ? ' cassa di birra' : ' casse di birra') + '</span></span><span class="d" style="font-size:32px">' + (c.banchetto + c.cassa) + '</span></a>'; })() + '</section>';
@@ -458,6 +458,8 @@
     return '<div class="stack" style="gap:8px"><span class="lbl">Il banchetto in foto · ' + all.length + '</span><div class="gallery" role="list">' +
       all.map(function (src, i) { return '<button class="gthumb" type="button" role="listitem" data-zoom="' + esc(src) + '" aria-label="Apri la foto ' + (i + 1) + ' di ' + all.length + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>'; }).join('') + '</div></div>';
   }
+  // voto come l'ha scritto il giudice (es. "7+"); vote resta il numero per classifica e media
+  function voteTxt(b) { return b.vote_text ? esc(b.vote_text) : f1(b.vote); }
   function badge(b) { return b.vote_label ? '<span class="pill badge" title="Titolo dato dal giudice">' + esc(b.vote_label.toUpperCase()) + '</span>' : ''; }
   function banchetti() {
     var vb = voted(), pend = pending(), rules = DB.meta.banchetti_rules || {};
@@ -467,7 +469,7 @@
     if (lb) {
       h += '<section class="card flush">' + photo(lb.photo, lb.instagram_post, 'Foto del banchetto di ' + nick(lb.chef)) + '<div class="body">' +
         '<div style="display:flex;align-items:center;gap:14px"><div style="flex:1;min-width:0"><div class="lbl">Ultimo' + (lb.date ? ' · ' + dLong(lb.date) : lb.posted ? ' · ' + dLong(lb.posted) : '') + '</div><div class="chef-line"><span class="d" style="font-size:46px">' + esc(nick(lb.chef).toUpperCase()) + '</span>' + badge(lb) + '</div><div class="small" style="margin-top:2px">#' + P[lb.chef].number + ' · giudice ' + esc(nick(lb.judge)) + '</div></div>' +
-        '<div class="vote"><span class="d">' + f1(lb.vote) + '</span><span class="d">VOTO</span></div></div>' +
+        '<div class="vote"><span class="d">' + voteTxt(lb) + '</span><span class="d">VOTO</span></div></div>' +
         '<div class="chips">' + (lb.tags || []).map(function (t) { return '<span class="chip line">' + esc(t === 'home made' ? 'Fatto in casa' : t.charAt(0).toUpperCase() + t.slice(1)) + '</span>'; }).join('') + '</div>' +
         '<div class="list">' + menuItems(lb, true).map(function (m) { return '<div class="menu-row"><span>' + m[0] + '</span><span>' + esc(m[1]) + '</span></div>'; }).join('') + '</div>' +
         (lb.judge_highlight ? '<div class="note">' + ICON.star + '<span>Il meglio per il giudice: ' + esc(lb.judge_highlight) + '.' + (lb.judge_minus ? ' Malus: ' + esc(lb.judge_minus) + '.' : '') + '</span></div>' : '') +
@@ -485,7 +487,7 @@
       '<div class="list">' + sorted.map(function (b, i) {
         var pos = 1; for (var k = 0; k < i; k++) if (sorted[k].vote > b.vote) pos++;
         var dish = menuItems(b).filter(function (m) { return m[0] === 'Primo' || m[0] === 'Dolce'; }).map(function (m) { return m[1]; }).join(' · ');
-        return '<button class="li chefrow' + (b === lb ? ' on' : '') + '" type="button" data-banch="' + b.id + '" aria-pressed="' + (b === lb) + '"><span class="rank">' + pos + '</span><span class="grow"><span class="name">' + esc(nick(b.chef)) + '</span><span class="small" style="font-size:12px">' + esc(dish) + '</span><span class="small" style="font-size:12px;font-weight:600;color:var(--gold)">' + (b === lb ? 'In vetrina qui sopra' : 'Vedi il banchetto') + ((b.gallery || []).length ? ' · ' + ((b.gallery || []).length + 1) + ' foto' : '') + '</span></span><span class="val gold" style="font-size:30px">' + f1(b.vote) + '</span></button>';
+        return '<button class="li chefrow' + (b === lb ? ' on' : '') + '" type="button" data-banch="' + b.id + '" aria-pressed="' + (b === lb) + '"><span class="rank">' + pos + '</span><span class="grow"><span class="name">' + esc(nick(b.chef)) + '</span><span class="small" style="font-size:12px">' + esc(dish) + '</span><span class="small" style="font-size:12px;font-weight:600;color:var(--gold)">' + (b === lb ? 'In vetrina qui sopra' : 'Vedi il banchetto') + ((b.gallery || []).length ? ' · ' + ((b.gallery || []).length + 1) + ' foto' : '') + '</span></span><span class="val gold" style="font-size:30px">' + voteTxt(b) + '</span></button>';
       }).join('') +
       pend.map(function (b) { return '<div class="li"><span class="rank wait">?</span><span class="grow"><span class="name muted">' + esc(nick(b.chef)) + (b.date ? ' · ' + dShort(b.date).toLowerCase() : '') + '</span><span class="small" style="font-size:12px">Banchetto fatto, in attesa del giudizio di ' + esc(nick(b.judge)) + '</span></span></div>'; }).join('') +
       '</div>' + (vb.length ? '<div class="grid2" style="margin-top:10px"><div class="tile"><span class="d" style="font-size:30px">' + lemon + ' su ' + vb.length + '</span><span>con torta al limone</span></div><div class="tile"><span class="d" style="font-size:30px">' + homemade + ' su ' + vb.length + '</span><span>con qualcosa fatto in casa</span></div></div>' : '') + '</section>';
