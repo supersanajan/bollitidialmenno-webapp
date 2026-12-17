@@ -3129,6 +3129,10 @@ window.BOLLITI = {
     "dolce": [
      "torta Kinder al cioccolato bianco",
      "torta al limone"
+    ],
+    "bevande": [
+     "birra",
+     "Coca-Cola"
     ]
    },
    "tags": [
@@ -3141,7 +3145,11 @@ window.BOLLITI = {
    "vote_label": null,
    "judge_highlight": "lasagne e pasta al forno fatte in casa, ottime",
    "judge_minus": "niente bis, quantità da rivedere, e torta Kinder difficile da tagliare",
-   "instagram_post": "https://www.instagram.com/p/Dg-m2wBkXVW/"
+   "instagram_post": "https://www.instagram.com/p/Dg-m2wBkXVW/",
+   "photo": "/img/foto/banchetto-7.jpg",
+   "gallery": [
+    "/img/foto/banchetto-7-2.jpg"
+   ]
   }
  ],
  "standings": {
@@ -3347,6 +3355,8 @@ window.BOLLITI = {
   "banchetto-4",
   "banchetto-6",
   "banchetto-6-2",
+  "banchetto-7",
+  "banchetto-7-2",
   "merch-felpa",
   "partita-1",
   "partita-10",
