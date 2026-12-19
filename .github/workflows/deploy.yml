@@ -1,15 +1,40 @@
-# Ogni push su main pubblica la cartella "public" su Cloudflare.
+# Pubblica la cartella "public" su Cloudflare:
+# - a ogni push su main (aggiornamenti fatti da Claude);
+# - due volte al giorno controlla la classifica FIP e, se è cambiata, la salva e ripubblica il sito.
 name: Pubblica su Cloudflare
 on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: "17 6,18 * * *"   # circa 7:17 e 19:17 in Italia
+permissions:
+  contents: write
+concurrency:
+  group: pubblica
+  cancel-in-progress: false
 jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Classifica FIP
+        id: classifica
+        if: github.event_name != 'push'
+        run: python3 scripts/classifica.py
+      - name: Salva la classifica nella repository
+        if: steps.classifica.outputs.changed == 'true'
+        run: |
+          git config user.name "Classifica automatica"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add classifica/classifica.js
+          git commit -m "Classifica FIP aggiornata in automatico"
+          git pull --rebase -q origin main
+          git push -q origin HEAD:main
+      - name: Metti la classifica nel sito
+        run: if [ -f classifica/classifica.js ]; then cp classifica/classifica.js public/classifica.js; fi
       - uses: cloudflare/wrangler-action@v3
+        if: github.event_name != 'schedule' || steps.classifica.outputs.changed == 'true'
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

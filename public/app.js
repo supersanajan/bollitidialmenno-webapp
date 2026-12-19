@@ -2,6 +2,9 @@
 (function () {
   'use strict';
   var DB = window.BOLLITI;
+  // classifica letta in automatico dalla FIP (classifica.js); vince se è più recente di quella nei dati
+  var AUTO = window.BOLLITI_CLASSIFICA;
+  if (AUTO && AUTO.rows && AUTO.rows.length && (!DB.standings || (AUTO.updated || '') >= (DB.standings.updated || ''))) DB.standings = AUTO;
   var app = document.getElementById('app');
   var LOGO = (document.getElementById('logo-src') || {}).src || '';
 
