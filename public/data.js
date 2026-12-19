@@ -29,7 +29,7 @@ window.BOLLITI = {
    "Lambers Triuggio": "Lambers",
    "Pol. Monticellese": "Monticellese"
   },
-  "updated": "2026-12-17"
+  "updated": "2026-12-19"
  },
  "players": [
   {
@@ -2883,6 +2883,189 @@ window.BOLLITI = {
     "instagram_post": "https://www.instagram.com/p/Dg484_-EWul/"
    },
    "stats_note": "Punti dal tabellino della squadra."
+  },
+  {
+   "round": 12,
+   "date": "2026-12-18",
+   "home": false,
+   "opponent": "Pol. Besanese",
+   "score": {
+    "bolliti": 58,
+    "opponent": 60
+   },
+   "result": "L",
+   "overtime": false,
+   "quarters": {
+    "bolliti": [
+     20,
+     8,
+     16,
+     14
+    ],
+    "opponent": [
+     14,
+     18,
+     19,
+     9
+    ]
+   },
+   "bench_as_staff": [],
+   "stats": [
+    {
+     "p": "nico",
+     "n": 2,
+     "s": false,
+     "pts": 6,
+     "p2": 3,
+     "p3": 0,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "ragno-violino",
+     "n": 7,
+     "s": false,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "il-grigio",
+     "n": 9,
+     "s": false,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "ft": 0,
+     "pf": 0
+    },
+    {
+     "p": "guala",
+     "n": 10,
+     "s": true,
+     "pts": 6,
+     "p2": 0,
+     "p3": 2,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "wade",
+     "n": 13,
+     "s": false,
+     "pts": 2,
+     "p2": 1,
+     "p3": 0,
+     "ft": 0,
+     "pf": 2
+    },
+    {
+     "p": "santo",
+     "n": 17,
+     "s": false,
+     "pts": 11,
+     "p2": 1,
+     "p3": 3,
+     "ft": 0,
+     "pf": 4
+    },
+    {
+     "p": "luchi",
+     "n": 18,
+     "s": false,
+     "pts": 3,
+     "p2": 1,
+     "p3": 0,
+     "ft": 1,
+     "pf": 1
+    },
+    {
+     "p": "betti",
+     "n": 19,
+     "s": true,
+     "pts": 7,
+     "p2": 2,
+     "p3": 0,
+     "ft": 3,
+     "pf": 2
+    },
+    {
+     "p": "galbio",
+     "n": 24,
+     "s": false,
+     "pts": 0,
+     "p2": 0,
+     "p3": 0,
+     "ft": 0,
+     "pf": 0,
+     "dnp": true
+    },
+    {
+     "p": "tia",
+     "n": 25,
+     "s": true,
+     "pts": 6,
+     "p2": 3,
+     "p3": 0,
+     "ft": 0,
+     "pf": 3
+    },
+    {
+     "p": "josia",
+     "n": 27,
+     "s": true,
+     "pts": 11,
+     "p2": 0,
+     "p3": 3,
+     "ft": 2,
+     "pf": 3,
+     "technical": 1
+    },
+    {
+     "p": "giannino",
+     "n": 33,
+     "s": true,
+     "pts": 3,
+     "p2": 0,
+     "p3": 1,
+     "ft": 0,
+     "pf": 3
+    }
+   ],
+   "app": null,
+   "recap": {
+    "source": "caption Instagram",
+    "headline": "Sconfitta di due punti a Besana: rimonta completata, sorpasso a 2 minuti dalla fine, poi decidono i liberi",
+    "running_score": [
+     "20-14",
+     "28-32",
+     "44-51",
+     "58-60"
+    ],
+    "moments": [
+     {
+      "q": "Q1",
+      "text": "Uno dei migliori primi quarti della stagione: un paio di canestri da sotto di Betti, due bombe dell'eterno Guala e una a testa per Giannino e Santo. 20-14 dopo dieci minuti."
+     },
+     {
+      "q": "Q2",
+      "text": "I Bolliti non si ripetono: parziale di 18-8 per Besana, che va all'intervallo avanti 32-28."
+     },
+     {
+      "q": "Q3",
+      "text": "Coach Aiolfi prova la zona, ma due triple di Besana valgono subito il +10. Pian piano il margine si riduce: 44-51 a dieci minuti dalla fine."
+     },
+     {
+      "q": "Q4",
+      "text": "I Bolliti riprendono Besana e passano avanti a 2 minuti dalla fine con un ritrovato Josia dall'arco, 3 triple in serata. Besana però non sbaglia dalla lunetta e chiude sul 60-58."
+     }
+    ],
+    "opponent_3pt_made": null,
+    "team_photo": "/img/foto/partita-12.jpg",
+    "instagram_post": "https://www.instagram.com/p/DhH7XPzETxA/"
+   }
   }
  ],
  "discipline": {
@@ -2917,6 +3100,13 @@ window.BOLLITI = {
    {
     "round": 7,
     "p": "santo",
+    "type": "technical",
+    "owes": "banchetto",
+    "status": "dovuta"
+   },
+   {
+    "round": 12,
+    "p": "josia",
     "type": "technical",
     "owes": "banchetto",
     "status": "dovuta"
@@ -3364,6 +3554,7 @@ window.BOLLITI = {
   "partita-1",
   "partita-10",
   "partita-11",
+  "partita-12",
   "partita-2",
   "partita-3",
   "partita-4",
