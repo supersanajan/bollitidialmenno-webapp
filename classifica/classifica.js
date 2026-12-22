@@ -1,5 +1,5 @@
 window.BOLLITI_CLASSIFICA = {
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "after_round": 12,
  "source": "FIP, classifica letta in automatico (conta solo i risultati ufficiali)",
  "rows": [
@@ -27,6 +27,17 @@ window.BOLLITI_CLASSIFICA = {
   },
   {
    "pos": 3,
+   "team": "D'Avino Mandello",
+   "pts": 16,
+   "g": 12,
+   "w": 8,
+   "l": 4,
+   "pf": 751,
+   "pa": 753,
+   "us": false
+  },
+  {
+   "pos": 4,
    "team": "Basket Biassono",
    "pts": 16,
    "g": 12,
@@ -34,17 +45,6 @@ window.BOLLITI_CLASSIFICA = {
    "l": 4,
    "pf": 735,
    "pa": 680,
-   "us": false
-  },
-  {
-   "pos": 4,
-   "team": "D'Avino Mandello",
-   "pts": 14,
-   "g": 11,
-   "w": 7,
-   "l": 4,
-   "pf": 697,
-   "pa": 707,
    "us": false
   },
   {
@@ -128,11 +128,11 @@ window.BOLLITI_CLASSIFICA = {
    "pos": 12,
    "team": "G.S. Due VI Galbiate",
    "pts": 8,
-   "g": 11,
+   "g": 12,
    "w": 4,
-   "l": 7,
-   "pf": 660,
-   "pa": 690,
+   "l": 8,
+   "pf": 706,
+   "pa": 744,
    "us": false
   },
   {
